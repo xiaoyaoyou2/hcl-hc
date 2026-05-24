@@ -1,0 +1,1 @@
+variable "secret" { default = "hcl_default" }
